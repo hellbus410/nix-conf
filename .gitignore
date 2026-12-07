@@ -9,7 +9,11 @@ result-*
 **/.nixos-test-history
 
 # Ignore unencrypted secret files (encrypted SOPS YAML in secrets/ is tracked)
+*.key
+*.pem
 *.passwd
+*~
+.DS_Store
 secrets/**/*.env
 secrets/**/*.txt
 
